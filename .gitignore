@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files
+data/
+organized_data/
+*.csv
+*.mp4
+*.avi
+*.mov
+
+# Model files (uncomment if you don't want to commit models)
+# *.h5
+# *.hdf5
+# *.keras
+# *.tflite
+# *.pth
+# *.pt
+# *.pkl
+
+# TensorFlow
+*.pb
+*.tflite
+__pycache__/
+
+# PyTorch
+*.pth
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+tensorboard_logs/
+
+# Environment variables
+.env
+.env.local
+
+# Flask
+instance/
+.webassets-cache
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Large PDF files (optional - uncomment if needed)
+# *.pdf
+
